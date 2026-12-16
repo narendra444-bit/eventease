@@ -1,5 +1,6 @@
 
 import './App.css'
+import heroImg from './assets/images/hero-event.png'
 
 function App() {
   return (
@@ -48,12 +49,11 @@ function App() {
           </div>
 
           <div className="hero-visual">
-            <div className="hero-placeholder">
-              <span>YOUR EVENT</span>
-              <h2>Starts here.</h2>
-              <p>Chairs · Tents · Tables · More</p>
-            </div>
-          </div>
+  <img
+    src={heroImg}
+    alt="Beautiful outdoor event setup with a decorated tent"
+  />
+</div>
         </section>
 
         <section className="categories" id="categories">
